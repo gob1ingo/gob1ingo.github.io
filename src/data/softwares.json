@@ -169,6 +169,13 @@
             "src_doc":"https://code.visualstudio.com/Docs",
             "image":"https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fuxwing.com%2Fwp-content%2Fthemes%2Fuxwing%2Fdownload%2Fbrands-and-social-media%2Fvisual-studio-code-icon.png&f=1&nofb=1&ipt=ffb6dc200220aa7d38600ba92f5478068c54b2343fabd0c9dadef841756a7cc0",
             "links":[]
+        },
+        {
+            "id":15,
+            "title":"Claude",
+            "src_doc":"https://claude.ai/",
+            "image":"https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ffreepnglogo.com%2Fimages%2Fall_img%2Fclaude-ai-icon-65aa.png&f=1&nofb=1&ipt=f6768accaab820134b5ae67c5b6f42909c7778744c45007ee44b7b0aeffd43fc",
+            "links":[]
         }
     ]
 }
