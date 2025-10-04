@@ -7,8 +7,9 @@ function Header() {
                 <Link to="/">Matthew Sikorski</Link>
             </h1>
             <nav>
+                <a href="#namecard">Intro.</a>
                 <a href="#credentials">Credentials</a>
-                <a href="#software-experience">Software Experience</a>
+                <a href="#software-experience">Software Exp.</a>
             </nav>
         </header>
     );
